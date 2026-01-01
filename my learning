@@ -1,1 +1,45 @@
+To clone a repository from GitHub using Git Bash, you will use the command. The process is straightforward and involves obtaining the repository's URL and running the command in your local terminal 
+
+Prerequisites
+1.	Git and Git Bash installed: Ensure you have
+Git installed
+
+on your system, which includes Git Bash for Windows.
+2.	A GitHub account: You need a GitHub account and access to the repository you want to clone. 
+
+Step-by-Step Guide
+
+1. Navigate to the Repository on GitHub
+•	Open the repository's page on
+GitHub
+
+.
+
+2. Get the Clone URL
+•	Locate the green; Code button and click it.
+•	In the dropdown menu, ensure HTTPS is selected (this is the simplest method for public repositories).
+•	Click the clipboard icon to copy the repository URL [1]. The URL should look something like . [https://github.com] 
+ 
+
+3. Open Git Bash
+•	Open Git Bash on your local computer. You can typically find it by searching for "Git Bash" in your Start menu or right-clicking in a folder in your file explorer and selecting Git Bash Here  
+ 
+
+4. Navigate to your desired local directory
+•	Use the (change directory) command to move to the folder where you want to save the cloned repository. For example: 
+
+5. Run the command
+•	Type followed by the URL you copied from GitHub [1].
+•	Press Enter to execute the command  
+
+6. Enter Credentials (if prompted)
+•	If the repository is private, or if you are using SSH instead of HTTPS for the first time, Git Bash may ask for your GitHub username and a Personal Access Token (PAT) [1]. GitHub no longer accepts account passwords for command-line operations. 
+
+What happens next?
+
+Once the command runs successfully:
+•	Git will download all the files and the entire version history of the repository [1].
+•	A new folder with the same name as the repository will be created in your current directory.
+•	You can now navigate into this new directory and start working on the code locally [1].  
+
 
